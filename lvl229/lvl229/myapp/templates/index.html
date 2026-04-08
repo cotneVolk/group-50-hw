@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    {%for i in mentor%}
+    <p>{{i.mentor_name}} {{i.mentor_surname}}</p>
+    {%endfor%}
+    
+    <br><br>
+    
+    {%for x in GOA%}
+    <p>{{x.name}} {{x.highest_role}}</p>
+    {%endfor%}
+
+</body>
+</html>
